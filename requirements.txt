@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+PyJWT
+pandas
+scikit-learn
+joblib
+fpdf
+openpyxl
+requests
+Flask-Babel
+Flask-CORS
